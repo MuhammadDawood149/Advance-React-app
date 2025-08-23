@@ -180,6 +180,7 @@ progress {
   font-size: 2rem;
   font-weight: 500;
   margin-bottom: 1.6rem;
+  width: 50rem;
 }
 
 .result span {
